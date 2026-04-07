@@ -20,7 +20,7 @@ People have cross-functional/cross-domain capabilities have better pay?  For ex
 
 Prior experience before you get into development counts or not?  From no prior experience (e.g. fresh graduates) to career changes with years of prior experience in another role.
 
-Does the way a person acquire development skills affect the pay s/he gets?  Boot camp, universities, self study... which method results in better pay?
+Does the way a person acquire development skills affect the pay s/he gets?  Boot camp, university, self study... which method results in better pay?
 
 Did having AI skills back in 2025 give a developer a better salary?
 
