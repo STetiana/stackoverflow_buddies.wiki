@@ -14,3 +14,7 @@ People have cross-functional/cross-domain capabilities have better pay?  For ex
 - More than one functional domain e.g. knowledge on building solutions not only for transaction processing but also for business intelligence
 
 Additional hints from teachers on the project brief at https://github.com/ReDI-School/data-circle/blob/main/projects/stackoverflow/Sprint1.md
+
+From the YData profile report:
+
+<img style="max-width:100%;height:auto;" alt="image" src="https://github.com/user-attachments/assets/cc82746a-7b17-48a5-a88b-ec08369bc816" />
