@@ -1,0 +1,2 @@
+Does salary depends solely on position/experience or there are hidden causer like person's knowledge and leadership? 
+There are a lot of outliers in the salary column. Maybe there is dependency between salary and country, so these are not really outliers.
