@@ -8,7 +8,7 @@ Geography e.g. continent, country etc.  See https://www.euronews.com/my-europe/2
 
 Nature of job - partly indicated by job position
 
-Does salary depends solely on position/experience or there are hidden causer like person's knowledge and leadership? 
+Does salary depends solely on position/experience or there are hidden causes like person's knowledge and leadership? 
 
 There are a lot of outliers in the salary column. Maybe there is dependency between salary and country, so these are not really outliers.
 
