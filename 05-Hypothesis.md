@@ -1,3 +1,5 @@
+Business question:
+
 What factors influence the annual salary of developers in the Stack Overflow community?
 
 From our brainstorming:
