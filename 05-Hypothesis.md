@@ -1,3 +1,6 @@
+What factors influence the annual salary of developers in the Stack Overflow community?
+
+From our brainstorming:
 
 Geography e.g. continent, country etc.  See https://www.euronews.com/my-europe/2026/04/02/which-european-countries-have-the-best-salaries-after-taxes
 
@@ -13,8 +16,10 @@ People have cross-functional/cross-domain capabilities have better pay?  For ex
 - More than one technical topics e.g. statistics and software engineering (e.g. data scientists)
 - More than one functional domain e.g. knowledge on building solutions not only for transaction processing but also for business intelligence
 
-Additional hints from teachers on the project brief at https://github.com/ReDI-School/data-circle/blob/main/projects/stackoverflow/Sprint1.md
+Findings from ydata-profiling profile report:
 
-From the YData profile report:
-
+<hr>
 <img style="max-width:100%;height:auto;" alt="image" src="https://github.com/user-attachments/assets/cc82746a-7b17-48a5-a88b-ec08369bc816" />
+<hr>
+
+Additional hints from teachers on the project brief at https://github.com/ReDI-School/data-circle/blob/main/projects/stackoverflow/Sprint1.md
