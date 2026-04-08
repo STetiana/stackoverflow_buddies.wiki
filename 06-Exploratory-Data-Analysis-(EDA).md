@@ -2,7 +2,7 @@ It has been decided that all team members should perform EDA individually in par
 
 Individual results on EDA should be passed to Marielle by Monday 13.04.2026 10:00.  She will prepare a consolidated, consistent writeup on EDA findings by 16.04.2026 15:00 where scripted removal of data, imputation, feature engineering etc. in Sprint 2 will be based on.
 
-As a temporary setup, branches should be named after each team member's first name.  
+As a temporary setup, branches should be named after each team member's first name.  Changes in these branches can be made without other's approval.
 
 Notebooks should be named by the sprint number, the overwhelming task on hand and the team member's name e.g. sprint01_eda_chris.
 
