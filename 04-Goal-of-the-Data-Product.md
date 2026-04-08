@@ -9,3 +9,5 @@ Brainstormed the following options:
 4.  Other ideas?
 
 Out of the above we picked #2 - help job seekers to negotiate and justify their pay given their skills, industry, location, responsibilities etc.
+
+After initial EDA up to 07.04.2026, we further decided to focus on German-speaking (DACH) job market across Austria (A), Germany (D) and Switzerland (CH).
