@@ -1,6 +1,3 @@
-https://rogerdudler.github.io/git-guide/
-https://learngitbranching.js.org/
-
 <img alt="image" style="max-width:100%;height:auto;" src="https://github.com/user-attachments/assets/59feb291-e769-45d5-ad5b-fb3056eabf83" />
 <hr>
 
@@ -11,4 +8,10 @@ https://learngitbranching.js.org/
 <hr>
 
 <img alt="image" style="max-width:100%;height:auto;" src="https://github.com/user-attachments/assets/71c9e2bc-e3f4-4d02-88ef-11caf4579e63" />
+<hr>
+
+https://rogerdudler.github.io/git-guide/
+<hr>
+
+https://learngitbranching.js.org/
 <hr>
