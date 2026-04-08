@@ -31,7 +31,7 @@ Remote work gets you a better pay?
 ### Hints from teachers inside the project brief
 https://github.com/ReDI-School/data-circle/blob/main/projects/stackoverflow/Sprint1.md
 
-### Findings from ydata-profiling profile report
+### Findings from ydata-profiling profile report during EDA
 
 <img style="max-width:100%;height:auto;" alt="image" src="https://github.com/user-attachments/assets/cc82746a-7b17-48a5-a88b-ec08369bc816" />
 
