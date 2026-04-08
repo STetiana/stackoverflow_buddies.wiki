@@ -15,8 +15,8 @@ What factors influence the annual salary of developers in the Stack Overflow com
 * People have cross-functional/cross-domain capabilities have better pay?  For example, capabilities across:
     * Business and tech e.g. business users who programs
     * Tech and management e.g. technical managers who are still hands-on
-    * More than one technical topics e.g. statistics and software engineering (e.g. data scientists)
-    * More than one functional domain e.g. knowledge on building solutions not only for transaction processing but also for business intelligence
+    * More than one technical skillsets e.g. statistics and software engineering (e.g. data scientists)
+    * More than one functional domains e.g. transaction processing systems and business intelligence systems
 
 * Prior experience before you get into development results in a better pay?  From no prior experience (e.g. fresh graduates) to career changes with years of prior experience in another role.
 
