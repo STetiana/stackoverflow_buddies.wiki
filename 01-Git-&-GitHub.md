@@ -10,6 +10,9 @@
 <img alt="image" style="max-width:100%;height:auto;" src="https://github.com/user-attachments/assets/71c9e2bc-e3f4-4d02-88ef-11caf4579e63" />
 <hr>
 
+https://about.gitlab.com/topics/version-control/what-is-git-workflow/
+<hr>
+
 https://rogerdudler.github.io/git-guide/
 <hr>
 
