@@ -1,4 +1,4 @@
-It's an amazing tool industrializing many mundane EDA tasks.  Something to be aware of based on our limited experience using it in this project as of 14.04.2026):
+It is an amazing tool industrializing many mundane EDA tasks.  Something to be aware of based on our limited experience using it in this project as of 14.04.2026 though!
 
 - The generated report in HTML offers interactions and deeper dives into the data set.  Be sure to check them out instead of just looking at the front page!
 
