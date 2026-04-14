@@ -4,6 +4,6 @@ It is an amazing tool industrializing many mundane EDA tasks.  Something to be a
 
 - The report in HTML format does not allow further annotations or comments to the analysis.  Notes and conclusions must be written somewhere else.
 
-- It runs only with older versions of Python before 3.12.  We are using 3.11.9.  
+- It runs only with older versions of Python before 3.12.  We have to downgrade our Python installation to 3.11.9 in order to use it.  For reasons see:  https://github.com/Data-Centric-AI-Community/ydata-profiling/issues/1618.  
 
 - It uses older versions of Python packages instead of the latest ones.  For example it downgraded our installation of pandas from 3.0.2 to 2.3.3.  
