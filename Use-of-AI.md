@@ -2,20 +2,21 @@ Chris:
 
 - I ask AI to explain error messages stripped of personal and project data to me.  For example:
 
-`what does this error mean?`
+```
+what does this error mean?`
 
-`in pearsonr(x, y, alternative, method, axis)`
-`669 return xp.finfo(type_)`
-`670 except (ValueError, TypeError):`
-`671 return xp.finfo(type _. dtype)`
-`AttributeError: 'numpy.dtypes.ObjectDType' object has no attribute 'dtype'`
+in pearsonr(x, y, alternative, method, axis)`
+669 return xp.finfo(type_)`
+670 except (ValueError, TypeError):`
+671 return xp.finfo(type _. dtype)`
+AttributeError: 'numpy.dtypes.ObjectDType' object has no attribute 'dtype'`
 
-`That error means one or both inputs to pearsonr are non-numeric (object dtype, e.g., strings, mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.  Quick diagnostic + fixes:`
+That error means one or both inputs to pearsonr are non-numeric (object dtype, e.g., strings, mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.  Quick diagnostic + fixes:`
 
-
-> 1. Check dtypes and sample values
-> ...
-> ...
+1. Check dtypes and sample values
+...
+...
+```
 
 - for sample code on how to perform a specific task, then decide on the option to take and customize the chosen generic code in the context of my script.  For example:
 
