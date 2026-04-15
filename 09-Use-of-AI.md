@@ -17,7 +17,7 @@ print(high_na.to_string())
 
 ```
 
-I also ask AI to explain error messages stripped of personal and project data to me.  For example:
+I also ask AI to explain error messages stripped of personal (e.g. machine and folder names) and project data to me.  For example:
 
 ```
 Prompt:
