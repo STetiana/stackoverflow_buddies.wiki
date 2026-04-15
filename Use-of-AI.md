@@ -15,11 +15,11 @@ AttributeError: 'numpy.dtypes.ObjectDType' object has no attribute 'dtype'
 
 Answer:  
 That error means one or both inputs to pearsonr are non-numeric (object dtype, e.g., strings, 
-mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.  Quick diagnostic 
-+ fixes:
+mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.  
+
+Quick diagnostic + fixes:
 
 1. Check dtypes and sample values
-...
 ...
 
 ```
@@ -32,11 +32,11 @@ How to list percentages with value > 50 in the following python and pandas code:
 print((df_results.isnull().mean()*100).round(2).to_string())
 
 Answer:
+
 One-liner:
 print((df_results.isnull().mean() * 100).round(2). loc[lambda s: s > 50].to_string())
 
 Or clearer:
-
 na_pct = (df_results. isnull().mean() * 100).round(2)
 high_na = na_pct[na_pct > 50]
 print(high_na.to_string())
