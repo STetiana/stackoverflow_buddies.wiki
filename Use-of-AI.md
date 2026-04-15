@@ -1,8 +1,25 @@
 Chris: 
 
-I ask AI to:
+I ask AI for sample code on how to perform a specific task without giving it my script or context.  I then try to understand the generic code given,  decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
 
-1. Explain error messages stripped of personal and project data.  For example:
+```
+Prompt:
+How to list percentages with value > 50 in the following python and pandas code: 
+print((df_results.isnull().mean()*100).round(2).to_string())
+
+Answer:
+
+One-liner:
+print((df_results.isnull().mean() * 100).round(2). loc[lambda s: s > 50].to_string())
+
+Or clearer:
+na_pct = (df_results. isnull().mean() * 100).round(2)
+high_na = na_pct[na_pct > 50]
+print(high_na.to_string())
+
+```
+
+I also ask AI to explain error messages stripped of personal and project data to me.  For example:
 
 ```
 Prompt:
@@ -24,21 +41,6 @@ Quick diagnostic + fixes:
 
 ```
 
-2.  I also ask AI for sample code on how to perform a specific task without giving it my script or context.  I then decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
+I do NOT use AI agents for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data to AI, although the data set is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.
 
-```
-Prompt:
-How to list percentages with value > 50 in the following python and pandas code: 
-print((df_results.isnull().mean()*100).round(2).to_string())
-
-Answer:
-
-One-liner:
-print((df_results.isnull().mean() * 100).round(2). loc[lambda s: s > 50].to_string())
-
-Or clearer:
-na_pct = (df_results. isnull().mean() * 100).round(2)
-high_na = na_pct[na_pct > 50]
-print(high_na.to_string())
-
-```
+Tell me if I am being dumb or if this is what you expect for students in a class!
