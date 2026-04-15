@@ -43,4 +43,4 @@ Quick diagnostic + fixes:
 
 I do NOT use AI agents for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data to AI, although the data set is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.
 
-Tell me if I am being dumb or if this is what you expect for students in a class!
+Tell me if I am being dumb or if this is what you expect from students in a class!
