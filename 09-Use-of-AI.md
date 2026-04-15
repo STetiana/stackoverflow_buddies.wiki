@@ -38,7 +38,7 @@ mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.
 
 I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with Ollama, LMStudio) for answers as much as possible before using large language models online.
 
-I do NOT use AI agents that code autonomously for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data values to AI, although the data set in our case is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.  I do NOT ask AI to write e.g. conclusions for me.
+I do NOT use AI agents that code autonomously for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data values to AI, although the data set in our case is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.
 
 Tell me if I am being dumb, or if this is what you expect from students in a class!  On the other hand if AI can or should be used further in a learning context please let me know as well so I can use more of it!
 
