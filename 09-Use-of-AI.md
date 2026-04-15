@@ -1,5 +1,7 @@
 Chris: 
 
+To begin with I search the web instead of using AI if I feel that the good old search will give me a reasonable answer already.
+
 I ask AI for sample code on how to perform a specific task without giving it my script or context.  I then try to understand the generic code given,  decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
 
 ```
@@ -35,8 +37,6 @@ mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.
 ```
 
 I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with Ollama or LMStudio) for answers as much as possible before using large language models online.
-
-I search the web instead of using AI if I feel that search will give me a reasonable answer already.
 
 I do NOT use AI agents that code autonomously for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data values to AI, although the data set in our case is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.  I do NOT ask AI to write e.g. conclusions for me.
 
