@@ -32,11 +32,6 @@ Answer:
 That error means one or both inputs to pearsonr are non-numeric (object dtype, e.g., strings, 
 mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.  
 
-Quick diagnostic + fixes:
-
-1. Check dtypes and sample values
-...
-
 ```
 
 I do NOT use AI agents for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data to AI, although the data set is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.
