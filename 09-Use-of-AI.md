@@ -2,9 +2,9 @@ Chris:
 
 Here is how I use AI in this project.
 
-To begin with, I still search the web instead of using AI if I feel that search will give me an answer already.  I must admit that once I started using an AI prompt in a single coding session after not finding what I want with search, it is very tempting to continue with AI instead of going back to search.
+To begin with, I still search the web instead of using AI if I feel that search will give me an answer already.  I must admit that in a coding session after repeatedly not finding what I want with search and started using AI, it is very tempting to continue with AI instead of going back to search.
 
-I ask AI for sample code on how to perform a specific task without giving it my script or context.  I then try to understand the generic code given,  decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
+I ask AI for sample code on how to perform a specific task.  I then try to understand the generic code given, decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
 
 ```
 Prompt:
@@ -82,9 +82,9 @@ of 0.4 is often a strong signal, even if it looks "weak" compared to textbook ex
 
 ```
 
-I must say I am not 100% sure about the opinion on correlation values 0.3, 0.4.  This is the part which I need to read further elsewhere and ask my classmates and teachers about.
+I must say I am not 100% sure about AI's opinion on correlation values 0.3, 0.4.  This is the part which I need to read further elsewhere and ask my classmates and teachers about.
 
-I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with Ollama, LMStudio etc.) for answers as much as possible before using large language models online.
+I use small language models (SLM, with less than 10B parameters e.g. codellama, gemma4) locally hosted on my laptop (with Ollama, LMStudio) for answers as much as possible before using large language models online.  They were getting reasonably good since the last 5 months.
 
 I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
 
