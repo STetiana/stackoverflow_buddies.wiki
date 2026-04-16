@@ -82,7 +82,7 @@ of 0.4 is often a strong signal, even if it looks "weak" compared to textbook ex
 
 The answers on social science data and the typical view of 0.5 match what I learnt in the last machine learning class.  AI's opinion on correlation values 0.3, 0.4 in social science and survey data contexts are new to me.  This are the parts which I need to read further elsewhere and ask my classmates and teachers about.
 
-I use small language models (SLM, with less than 10B parameters e.g. codellama, gemma4) locally hosted on my laptop (with Ollama, LMStudio) for answers as much as possible before using large language models online.  These small models are getting reasonably good since the last 5 months.
+I use small language models (SLM, with less than 10B parameters e.g. codellama, gemma4) locally hosted on my laptop (with e.g. Ollama, LMStudio) for answers as much as possible before using privacy-respecting large language models online.  These small models are getting reasonably good since the last 5 months.  Privacy-respecting online LLMs I use are Proton Luma, Mistral Le Chat, and Duck.ai.
 
 I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
 
