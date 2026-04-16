@@ -82,6 +82,8 @@ of 0.4 is often a strong signal, even if it looks "weak" compared to textbook ex
 
 ```
 
+I must say I am not 100% sure about the opinion on correlation values 0.3, 0.4.  This is the part which I need to read further elsewhere and ask my classmates and teachers about.
+
 I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with Ollama, LMStudio etc.) for answers as much as possible before using large language models online.
 
 I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
