@@ -1,6 +1,8 @@
 Chris: 
 
-To begin with, I search the web instead of using AI if I feel that the good old search will give me a reasonable answer already.
+Here is how I use AI in this project.
+
+To begin with, I still search the web instead of using AI if I feel that search will give me an answer already.  I must admit that once I started using an AI prompt in a single coding session after not finding what I want with search, it is very tempting to continue with AI instead of going back to search.
 
 I ask AI for sample code on how to perform a specific task without giving it my script or context.  I then try to understand the generic code given,  decide on the option to take, and customize the given generic code to fit in to my context and my script manually.  For example:
 
@@ -13,7 +15,7 @@ Answer:
 print((df_results.isnull().mean() * 100).round(2). loc[lambda s: s > 50].to_string())
 
 Or clearer:
-na_pct = (df_results. isnull().mean() * 100).round(2)
+na_pct = (df_results.isnull().mean() * 100).round(2)
 high_na = na_pct[na_pct > 50]
 print(high_na.to_string())
 
@@ -36,10 +38,38 @@ mixed types, or pandas objects), so SciPy can't get a numeric floating dtype.
 
 ```
 
-I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with Ollama, LMStudio) for answers as much as possible before using large language models online.
+Last but not least I ask AI about existing (statistical) theories:
 
-I do NOT use AI agents that code autonomously for this project.  I do NOT ask AI to write complete, project-specific code on my behalf.  I do NOT expose project-specific data structure or data values to AI, although the data set in our case is public and not sensitive.  I do NOT pass the data set to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT integrate AI with my IDE.
+```
+Prompt:
+What does a correlation value of 0.5 mean - in social science context, with survey data, when one-hot encoding is being used?
+
+Answer:
+A correlation value less than 0.5 generally indicates a weak to moderate relationship between two variables, depending on the sign (positive or negative) and the context of your data.  Since you are working with one-hot encoded data (dummy variables) in a social science context, here is how to interpret values below 0.5:
+
+1. The Magnitude (Strength)
+
+Correlation coefficients () range from -1 to +1.
+
+0.0 – 0.3 (or -0.3): Very Weak / Negligible. There is almost no linear relationship. Knowing the value of one variable tells you very little about the other.
+
+0.3 – 0.5 (or -0.3 to -0.5): Weak to Moderate. There is a discernible trend, but it is not strong. Many other factors are influencing the outcome.
+
+> 0.5: Moderate to Strong. (Though in social science/survey data, >0.5 is often considered quite strong).  Key Takeaway: If your correlation is 0.4, it means there is a slight tendency, but the relationship is not reliable enough to make strong predictions on its own.
+
+2. The Context of One-Hot Encoding (Crucial)
+
+You are correlating dummy variables (0 or 1) against a continuous variable.
+
+Mathematical Limit: Because dummy variables only take two values (0 and 1), the maximum possible correlation they can have with a continuous variable is often lower than correlations between two continuous variables.
+
+Interpretation: A correlation of 0.3 for a dummy variable might actually be statistically significant and meaningful in this context. Don't dismiss 0.3–0.4 too quickly: In survey data, finding a correlation of 0.4 is often a strong signal, even if it looks "weak" compared to textbook examples of height vs. weight.
+
+```
+
+I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with llama.cpp, Ollama, LMStudio, llamafile etc.) for answers as much as possible before using large language models online.
+
+I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT expose project-specific data structure or data values to AI (extra effort to stripe - I must admit from time to time it is tempting not to do that), although the subject matter in our case is public and not sensitive.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
 
 Tell me if I am being dumb, or if this is what you expect from students in a class!  On the other hand if AI can or should be used further in a learning context please let me know as well so I can use more of it!
-
 
