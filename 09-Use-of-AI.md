@@ -21,7 +21,7 @@ print(high_na.to_string())
 
 ```
 
-I also ask AI to explain error messages (stripped of personal e.g. machine and folder names and project data) to me.  For example:
+I also ask AI to explain error messages (stripped of personal data e.g. machine and folder names) to me.  For example:
 
 ```
 Prompt:
@@ -69,7 +69,7 @@ Interpretation: A correlation of 0.3 for a dummy variable might actually be stat
 
 I use small language models (SLM, with less than 10B parameters) locally hosted on my laptop (with llama.cpp, Ollama, LMStudio, llamafile etc.) for answers as much as possible before using large language models online.
 
-I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT expose project-specific data structure or data values to AI (extra effort to stripe - I must admit from time to time it is tempting not to do that), although the subject matter in our case is public and not sensitive.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
+I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code on its own.  I do NOT ask AI to code the EDA on my behalf.  I do NOT pass the data set itself to AI and ask it to analyze the data on its own.  I do NOT ask AI to write (e.g. conclusions) for me.  I do NOT ask AI to review my conclusions.
 
 Tell me if I am being dumb, or if this is what you expect from students in a class!  On the other hand if AI can or should be used further in a learning context please let me know as well so I can use more of it!
 
