@@ -16,10 +16,8 @@ https://about.gitlab.com/topics/version-control/what-is-git-workflow/
 https://rogerdudler.github.io/git-guide/
 <hr>
 
-GitHub CLI now collects pseudoanonymous telemetry 22.04.2026 - and how to turn it off
-https://cli.github.com/telemetry 
+https://learngitbranching.js.org/
 <hr>
 
-
-https://learngitbranching.js.org/
+How to turn of Github CLI Telemetry https://cli.github.com/telemetry 
 <hr>
