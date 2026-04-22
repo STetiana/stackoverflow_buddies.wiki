@@ -116,3 +116,7 @@ use a coding agent to quickly spin up a small project to get a feeling of how th
 fails).
 
 ```
+
+Further readings I noticed on the nemesis persona and productive friction at:
+
+https://www.bbc.com/future/article/20260417-ai-chatbots-could-be-making-you-stupider
