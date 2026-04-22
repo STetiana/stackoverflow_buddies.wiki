@@ -1,4 +1,4 @@
-Here is how Chris uses AI in this project:
+Here is how Chris uses AI in this project as of 04.2026:
 
 To begin with, I still search the web instead of using AI if I feel that search will give me an answer already.  I must admit that in a coding session after repeatedly not finding what I want with search and started using AI, it is very tempting to continue with AI instead of going back to search.
 
@@ -88,3 +88,18 @@ I do NOT integrate AI with my IDE.  I do NOT use autonomous AI agents that code 
 
 Tell me if I am being dumb, or if this is what you expect from students in a class!  On the other hand if AI can or should be used more/further in a learning context please let me know as well so I can use more of it!
 
+<hr>
+
+Kind feedback from teacher Bo!  Quote:
+
+'''
+
+...there is a spectrum of use cases between learning and productivity. You can kind of project personas onto the LLMs, with "tutor" for learning and "worker" for implementations. You can get the different responses by using different prompts and tools.
+
+Talk to the "tutor" when you need advice, e.g., when you are stuck trying to implement something, when you want an explanation of a method or algorithm, etc. Don't ask it to just solve the problem for you. Still looking up, verifying and expanding on the information through web search is also a good idea, e.g., often worth to look up the documentation when you learn about a new pandas or scikit-learn function.
+
+Talk to the "worker" when you know exactly what you want and just look for the execution of the plan. Discuss the plan, create specifications (which you can do in cooperation with the coding agent), then ask it to implement the code. You will need to review everything in depth, and it requires the personal experience to both prompt the agent and understand if it did the right thing.
+
+I would use the LLMs depending on what I'm trying to do at different points in time. Stick to the tutor approach as you are learning new things, but then at least dip your toe in trying to use a coding agent to quickly spin up a small project to get a feeling of how that works (and/or fails).
+
+'''
