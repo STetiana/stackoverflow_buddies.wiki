@@ -90,26 +90,30 @@ Tell me if I am being dumb, or if this is what you expect from students in a cla
 
 <hr>
 
-Kind and sincerely useful feedback from teacher Bo on 19.04.2026!  Quote:
+Kind and actionable feedback from teacher Bo on 19.04.2026, matching use cases with persona!  
+Quote:
 
 ```
 
-...this is just my point of view...  there is a spectrum of use cases between learning and productivity. 
-You can kind of project personas onto the LLMs, with "tutor" for learning and "worker" for implementations. 
-You can get the different responses by using different prompts and tools.
+...this is just my point of view.  ...there is a spectrum of use cases between learning and 
+productivity. You can kind of project personas onto the LLMs, with "tutor" for learning and 
+"worker" for implementations. You can get the different responses by using different prompts 
+and tools.
 
-Talk to the "tutor" when you need advice, e.g., when you are stuck trying to implement something, when you 
-want an explanation of a method or algorithm, etc. Don't ask it to just solve the problem for you. Still 
-looking up, verifying and expanding on the information through web search is also a good idea, e.g., often 
-worth to look up the documentation when you learn about a new pandas or scikit-learn function.
+Talk to the "tutor" when you need advice, e.g., when you are stuck trying to implement something, 
+when you want an explanation of a method or algorithm, etc. Don't ask it to just solve the problem 
+for you. Still looking up, verifying and expanding on the information through web search is also 
+a good idea, e.g., often worth to look up the documentation when you learn about a new pandas or 
+scikit-learn function.
 
-Talk to the "worker" when you know exactly what you want and just look for the execution of the plan. 
-Discuss the plan, create specifications (which you can do in cooperation with the coding agent), then ask 
-it to implement the code. You will need to review everything in depth, and it requires the personal experience 
-to both prompt the agent and understand if it did the right thing.
+Talk to the "worker" when you know exactly what you want and just look for the execution of the 
+plan. Discuss the plan, create specifications (which you can do in cooperation with the coding 
+agent), then ask it to implement the code. You will need to review everything in depth, and it 
+requires the personal experience to both prompt the agent and understand if it did the right thing.
 
-I would use the LLMs depending on what I'm trying to do at different points in time. Stick to the tutor approach 
-as you are learning new things, but then at least dip your toe in trying to use a coding agent to quickly spin up 
-a small project to get a feeling of how that works (and/or fails).
+I would use the LLMs depending on what I'm trying to do at different points in time. Stick to 
+the tutor approach as you are learning new things, but then at least dip your toe in trying to 
+use a coding agent to quickly spin up a small project to get a feeling of how that works (and/or 
+fails).
 
 ```
