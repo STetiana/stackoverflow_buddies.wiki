@@ -19,5 +19,5 @@ https://rogerdudler.github.io/git-guide/
 https://learngitbranching.js.org/
 <hr>
 
-How to turn of Github CLI Telemetry https://cli.github.com/telemetry 
+How to turn off Github CLI Telemetry https://cli.github.com/telemetry 
 <hr>
