@@ -90,8 +90,7 @@ Tell me if I am being dumb, or if this is what you expect from students in a cla
 
 <hr>
 
-Kind and actionable feedback from teacher Bo on 19.04.2026, matching use cases with persona!  
-Quote:
+Kind and actionable feedback from teacher Bo on 19.04.2026, matching use cases with persona!  Quote:
 
 ```
 
